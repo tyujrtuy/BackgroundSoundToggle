@@ -1,0 +1,10 @@
+## Interface: 120007
+## Title: 背景声音开关
+## Notes: 可拖动的按钮，一键开关音频设置里的背景声音（环境音效）
+## Author: Luther
+## Version: 1.0
+## IconTexture: Interface\Icons\INV_Misc_Headphone_01
+## Category: 界面增强
+## SavedVariables: BackgroundSoundToggleDB
+
+BackgroundSoundToggle.lua
